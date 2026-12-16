@@ -8,7 +8,7 @@ Founder of **[Franco Dynamics](https://franco-dynamics.com)**, *Bridging Logic &
 📍 Lebanon 🇱🇧 · Qatar 🇶🇦
 
 [![Website](https://img.shields.io/badge/franco--dynamics.com-1E3A8A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://franco-dynamics.com)
-[![Instagram](https://img.shields.io/badge/@francodynamics-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/francodynamics)
+[![Instagram](https://img.shields.io/badge/@alrayan.sherkawi-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alrayan.sherkawi)
 
 </div>
 
