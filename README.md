@@ -1,103 +1,44 @@
 <div align="center">
 
-# Al Rayan Al Sharkawi
+<a href="https://franco-dynamics.com"><img src="assets/hero.svg" width="100%" alt="Al Rayan Al Sharkawi, Founder of Franco Dynamics"></a>
 
-**Web Developer · Digital Marketing & SEO · AI & Automation**
-Founder of **[Franco Dynamics](https://franco-dynamics.com)**, *Bridging Logic & Imagination*
+<img src="assets/stats.svg" width="100%" alt="12+ years of coding, 120+ projects, 40+ clients, 14 countries">
 
-📍 Lebanon 🇱🇧 · Qatar 🇶🇦
-
-[![Website](https://img.shields.io/badge/franco--dynamics.com-1E3A8A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://franco-dynamics.com)
-[![Instagram](https://img.shields.io/badge/@alrayan.sherkawi-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alrayan.sherkawi)
+<img src="assets/marquee.svg" width="100%" alt="Websites, E-commerce, Web Apps, ERP Systems, Delivery Platforms, Loyalty and SaaS, AI Automation, SEO, Meta Ads, Branding">
 
 </div>
 
----
+<br>
 
-### 👋 About
+<img src="assets/t-work.svg" width="100%" alt="Featured Work">
 
-12+ years in programming. I build complete digital products end to end, from design and code to hosting, domains and marketing: websites, web apps, business systems and AI-powered tools for clients across the region.
+<a href="https://koussaychamma.com"><img src="assets/card-koussay.webp" width="100%" alt="Koussay Chamma: cinematic portfolio for a video creator"></a>
 
-> **Note:** Client projects are private. This page shows the work; the source code stays with me and my clients.
+<img src="assets/card-delivery.webp" width="100%" alt="Multi-store delivery platform: customer, driver, store and admin apps">
 
----
+<a href="https://manal-beauty.com"><img src="assets/card-manal.webp" width="100%" alt="Manal Tarrazi: luxury e-commerce for a nail serum"></a>
 
-## 🚀 Featured Work
+<a href="https://wafaago.com"><img src="assets/card-loyalty.webp" width="100%" alt="Loyalty Wallet: digital loyalty cards for salons, cafés and shops"></a>
 
-### 🎬 Koussay Chamma: Creative Portfolio
-Portfolio for a video editor and motion/3D artist. It has a cinematic scroll story, a TikTok-style reels feed, Instagram-style profile and 24-hour stories, and a full Arabic dashboard to manage every section, video and message.
+<a href="https://home-sloo.com"><img src="assets/card-homesloo.webp" width="100%" alt="Home Sloo: Arabic online store for a sleepwear brand in Qatar"></a>
 
-<table>
-<tr>
-<td width="72%"><img src="assets/koussay-desktop.jpg" alt="Koussay Chamma website, desktop"></td>
-<td width="28%"><img src="assets/koussay-mobile.jpg" alt="Koussay Chamma website, mobile"></td>
-</tr>
-</table>
+<img src="assets/card-erp.webp" width="100%" alt="Inventory and sales ERP for an industrial parts business">
 
-🔗 **Live:** [koussaychamma.com](https://koussaychamma.com)
-
----
-
-### 🛵 Multi-Store Delivery Platform
-A delivery platform for many stores in one place, with four apps in one system:
-
-<table>
-<tr>
-<td width="62%">
-
-- 🧑 **Customer app:** browse stores, cart, orders, coupons
-- 🏍️ **Driver app:** receive and deliver orders
-- 🏪 **Store panel:** menu, products and incoming orders
-- 🛠️ **Admin dashboard:** zones and delivery fees, banners, offers and coupons, home page layout
-- 🌍 Arabic + English · works on phone and desktop · ready for Google Play and App Store
-
-</td>
-<td width="38%"><img src="assets/delivery-mobile.jpg" alt="Delivery app, customer home screen"></td>
-</tr>
-</table>
-
----
-
-### 🏭 Business ERP: Inventory, Sales & Payments
-A complete management system for an industrial parts business:
-
-- 📦 Purchases, sales and stock across multiple warehouses
-- 💳 Customer debts with partial payments and due-date alerts
-- 💱 USD + LBP with an editable exchange rate
-- 👥 Staff accounts with per-user permissions (costs and profit hidden unless allowed)
-- 📊 Excel import and reports
-
-🔒 *Private client system. Demo available on request.*
-
----
-
-### 🌐 Franco Dynamics: Studio Website
-
-<img src="assets/franco-desktop.jpg" alt="Franco Dynamics website">
-
-🔗 **Live:** [franco-dynamics.com](https://franco-dynamics.com)
-
----
-
-## 🧰 What I Work With
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![AI](https://img.shields.io/badge/AI_&_Automation-412991?style=flat-square&logo=openai&logoColor=white)
-![SEO](https://img.shields.io/badge/SEO-4285F4?style=flat-square&logo=google&logoColor=white)
-![Meta Ads](https://img.shields.io/badge/Meta_Ads-0467DF?style=flat-square&logo=meta&logoColor=white)
-
----
+<a href="https://franco-dynamics.com"><img src="assets/card-franco.webp" width="100%" alt="Franco Dynamics studio website"></a>
 
 <div align="center">
 
-### 💬 Have a project in mind?
+**➕ And many more projects.** [Ask for the full portfolio →](https://franco-dynamics.com)
 
-**[Start a project with Franco Dynamics →](https://franco-dynamics.com)**
+<br>
 
-<sub>© Franco Dynamics. All rights reserved. Screenshots and project descriptions may not be reused without permission.</sub>
+<a href="https://franco-dynamics.com"><img src="assets/cta.svg" width="100%" alt="Let's build something people remember. Start a project."></a>
+
+<br><br>
+
+[![Website](https://img.shields.io/badge/franco--dynamics.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://franco-dynamics.com)
+[![Instagram](https://img.shields.io/badge/@alrayan.sherkawi-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alrayan.sherkawi)
+
+<sub>© Franco Dynamics. All rights reserved. Client projects are private; screenshots, designs and descriptions may not be reused without permission.</sub>
 
 </div>
